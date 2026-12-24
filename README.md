@@ -1,46 +1,39 @@
 # Carlos Palacio
 
-I build deterministic, verifiable tooling for AI coding agents: small tools that return measured results instead of model guesses, and that say "not validated" when they cannot know. Physics student, so I like claims that come with evidence.
+Physics student in Bogotá. I build small tools that make AI coding agents prove their work: checks run as plain code, and when something cannot be known, the tool says so.
 
-*Español: construyo herramientas deterministas y verificables para agentes de IA; los repositorios están documentados en inglés y español.*
+## Start here: rubber-duck
 
-<a href="https://github.com/Caelos-Palacio/opus-studio"><img src="https://raw.githubusercontent.com/Caelos-Palacio/opus-studio/main/docs/media/demo.gif" width="640" alt="opus-studio: every frame is a pure function of time, seek(t)"></a>
+A Claude Code plugin that stops an agent from guessing at bugs. It has to explain the code step by step, check each step with a command, and find where its explanation is wrong before its edit tools unlock.
 
-<sub>Rendered with <a href="https://github.com/Caelos-Palacio/opus-studio">opus-studio</a>: every frame is a pure function of time. Each repository below has its own demo.</sub>
+<a href="https://github.com/Caelos-Palacio/rubber-duck"><img src="https://raw.githubusercontent.com/Caelos-Palacio/rubber-duck/main/docs/media/demo.gif" width="640" alt="rubber-duck: claims are checked one by one, an edit is blocked until one is refuted, then the bug is fixed"></a>
 
-## What I build
+```text
+/plugin marketplace add Caelos-Palacio/rubber-duck
+/plugin install rubber-duck@rubber-duck
+```
 
-**Agent safety and credentials**
-- [agent-credential-broker](https://github.com/Caelos-Palacio/agent-credential-broker) - lets an agent perform authenticated actions without ever holding the API key or password (local encrypted vault, scoped tasks, quotas, metadata audit). Experimental, not independently audited.
-- [enlace](https://github.com/Caelos-Palacio/enlace) - connects agents to applications by researching the interface first, then planning and executing exact operations (SDK, CLI, MCP). Experimental.
+Tried it? [Tell me where it got in your way](https://github.com/Caelos-Palacio/rubber-duck/issues/new).
 
-**Observability and sessions**
-- [agent-observer](https://github.com/Caelos-Palacio/agent-observer) - provider-neutral local logging of agent metadata and evidence-based operational reviews.
-- [pi-session-workspace](https://github.com/Caelos-Palacio/pi-session-workspace) - session navigation, checkpoints and a local mailbox inside the Pi terminal agent.
-- [claude-agent-continuity](https://github.com/Caelos-Palacio/claude-agent-continuity) - keeps the work of a cut-off Claude Code subagent: safe WIP commits per git worktree, status, resume prompts and a hook.
+## Also worth a look
 
-**Debugging and deterministic guardrails**
-- [rubber-duck](https://github.com/Caelos-Palacio/rubber-duck) - makes a coding agent debug like a programmer explaining code to a rubber duck: it narrates the execution path as claims, checks each with a command, and may only edit after a claim is refuted. Claude Code plugin.
-- [rosetta-guards](https://github.com/Caelos-Palacio/rosetta-guards) - detects identifiers lost when an LLM compacts context, plus a controlled-vocabulary linter. No LLM, no dependencies.
-- [realign](https://github.com/Caelos-Palacio/realign) - checks declared relationships between project files and repairs only derived text blocks, with verifiable evidence.
+- **[opus-studio](https://github.com/Caelos-Palacio/opus-studio)**: motion graphics written as code. Any frame can be rendered on its own, so a program can check the video.
+- **[agentcad](https://github.com/Caelos-Palacio/agentcad)**: measures 3D-printable parts while an agent edits them: wall thickness, interference, strength margin. Alpha.
+- **[agent-credential-broker](https://github.com/Caelos-Palacio/agent-credential-broker)**: lets an agent call an API without ever seeing the key. Experimental, not independently audited.
 
-**3D and CAD for agents**
-- [agentcad](https://github.com/Caelos-Palacio/agentcad) - deterministic checks for OpenSCAD/STL designs (interference, printability, spec-as-code). A digital result is never labelled physical.
+<details>
+<summary>Smaller tools</summary>
 
-**Programmatic motion graphics**
-- [opus-studio](https://github.com/Caelos-Palacio/opus-studio) - code-driven film production engine for autonomous agents: pure `seek(t)` rendering, direction lint, fragment-based editing.
+- [rosetta-guards](https://github.com/Caelos-Palacio/rosetta-guards): catches paths, hashes and versions lost when a model summarizes.
+- [realign](https://github.com/Caelos-Palacio/realign): finds project files that no longer agree with each other.
+- [claude-agent-continuity](https://github.com/Caelos-Palacio/claude-agent-continuity): saves the work of a subagent that was cut off.
+- [agent-observer](https://github.com/Caelos-Palacio/agent-observer): local usage logs for coding agents, without prompts or secrets.
+- [pi-session-workspace](https://github.com/Caelos-Palacio/pi-session-workspace): sessions and checkpoints for the Pi terminal agent.
+- [enlace](https://github.com/Caelos-Palacio/enlace): connects agents to applications through planned, exact operations. Experimental.
+- [qwen-ncm-lab](https://github.com/Caelos-Palacio/qwen-ncm-lab): a preregistered model-distillation experiment, at an early stage.
 
-## Principles that repeat across the work
+</details>
 
-- **Deterministic.** Checks are plain code, so the same input gives the same answer and a gate can rely on it.
-- **Provider-neutral.** No dependence on one model, agent framework, terminal or account.
-- **Zero or minimal dependencies.** Standard library wherever possible.
-- **Evidence over claims.** Limits are documented, unknowns are reported as unknown, and experimental status is stated up front.
+I work with AI agents every day, including on these repositories.
 
-## Stack
-
-JavaScript / Node.js, Python, OpenSCAD, Linux, git, MCP.
-
-## Contact
-
-Open an issue or discussion on any of the repositories above.
+*Estudio física en Bogotá y construyo herramientas para que los agentes de IA demuestren lo que hacen. Puedes escribirme en español.*
