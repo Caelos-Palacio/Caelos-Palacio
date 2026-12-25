@@ -18,7 +18,7 @@ Tried it? [Tell me where it got in your way](https://github.com/Caelos-Palacio/r
 ## Also worth a look
 
 - **[opus-studio](https://github.com/Caelos-Palacio/opus-studio)**: motion graphics written as code. Any frame can be rendered on its own, so a program can check the video.
-- **[agentcad](https://github.com/Caelos-Palacio/agentcad)**: measures 3D-printable parts while an agent edits them: wall thickness, interference, strength margin. Alpha.
+- **[CADwitness](https://github.com/Caelos-Palacio/cadwitness)**: measures 3D-printable parts while an agent edits them: wall thickness, interference, strength margin. Alpha.
 - **[agent-credential-broker](https://github.com/Caelos-Palacio/agent-credential-broker)**: lets an agent call an API without ever seeing the key. Experimental, not independently audited.
 
 <details>
